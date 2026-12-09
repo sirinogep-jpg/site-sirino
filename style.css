@@ -70,7 +70,7 @@ a{color:var(--ceu)}
 @media (max-width:420px){.topo .btn{padding:8px 12px;font-size:13.5px}}
 
 /* abertura */
-.hero{background:url(img/fundo-escuro.jpg) right bottom/cover no-repeat,var(--grad);overflow:hidden;padding:44px 0 56px}
+.hero{background:url(img/fundo-escuro.svg) right bottom/cover no-repeat,var(--grad);overflow:hidden;padding:44px 0 56px}
 .hero .wrap{display:grid;gap:clamp(36px,4vw,56px);align-items:center}
 @media (min-width:1024px){.hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 .hero .sub{margin-top:18px;color:#D5E2F2;font-size:clamp(16px,1.4vw,18px)}
@@ -249,7 +249,7 @@ input[type=text]:focus,select:focus{outline:none;border-color:var(--voo);box-sha
 .faq details p{color:var(--txt);margin:0 0 15px;font-size:14.5px}
 
 /* chamada final */
-.final{background:url(img/fundo-escuro.jpg) right bottom/cover no-repeat,var(--grad);text-align:center}
+.final{background:url(img/fundo-escuro.svg) right bottom/cover no-repeat,var(--grad);text-align:center}
 .final .sub{margin:12px auto 0}
 .final .acoes{justify-content:center;margin-top:24px}
 @media (min-width:1024px) and (min-height:560px){main>section.final{min-height:auto;padding:72px 0}}
